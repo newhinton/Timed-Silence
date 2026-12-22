@@ -21,7 +21,7 @@ jobs:
         run: ./gradlew lint
       - name: Upload Reports
         if: always()
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v6
         with:
           name: Lint Reports
           path: ~/**/build/reports/
